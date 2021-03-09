@@ -23,6 +23,15 @@ Welcome to the practicalConsiderationsCNLP wiki!
 | CLEF | Suicide Notes Database | 1300 notes collected between 1950 and 2011, 1,278 annotated notes | | | | [Health NLP Consortium](http://center.healthnlp.org) |
 | Clinical Abbreviation Sense Inventory |  | 352,267 dictated clinical notes, 440 most frequently used abbreviations and acronyms | medical abbreviations | UMLS, ADAM, Stedman’s Medical Abbreviations, Acronyms & Symbols (4th edition) | | [Linguistic Annotations](https://conservancy.umn.edu/handle/11299/137703)|
 | BioScope | | clinical records, abstracts and full articles | 20,000 sentences | Negation, speculation and linguistic scope | | [Linguistic Annotations](https://rgai.inf.u-szeged.hu/node/105) |
+| CRAFT | Biomedical literature | 97 full length papers (>790,000 terms) | All mentions of biomedical concepts from 9 ontologies / coreference / Penn Treebank markup | Cell type ontology, the Chemical Entities of Biological Interest ontology, the NCBI Taxonomy, the Protein Ontology, the Sequence Ontology, the entries in Entrez Gene database, 3 subontologies of the Gene Ontology | | [Linguistic Annotations](http://bionlp-corpora.sourceforge.net/CRAFT/)| 
+| GENIA event extraction | Biomedical literature | PubMed abstracts and PMC full papers | Events occurring upon gene or gene product:
+Gene expression, Transcription, Protein catabolism, Phosphorylation, Localization, Binding, Regulation, Positive regulation, Negative regulation | | [Linguistic Annotations](http://2011.bionlp-st.org/home/genia-event-extraction-genia)|
+| BioInfer | Biomedical literature | Biomedical abstracts, 1,100 sentences | Entities, relationships and syntactic dependencies
+Protein, gene and relationships | | [Linguistic Annotations](http://mars.cs.utu.fi/BioInfer/)|
+| NCBI disease corpus | Biomedical | 793 PubMed abstracts | 6,892 disease mentions, 790 unique disease concepts | Disease MeSH, OMIM | 
+https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/ |
+| BioCreative V | Biomedical | 1,500 PubMed articles, 500 train/test/val | Chemicals, diseases and relations MeSH |  | | https://biocreative.bioinformatics.udel.edu/accounts/login/?next=/resources/corpora/biocreative-v-cdr-corpus/|
+
 
 
  
