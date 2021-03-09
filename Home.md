@@ -8,6 +8,12 @@ Welcome to the practicalConsiderationsCNLP wiki!
 |  i2b2 – smoking challenge (2006) | discharge summaries | total notes: 502 (398 train / 104 test) | Smoking status: Past smoker, current smoker, smoker, non-smoker, unknown  |  |  |  [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/) |
 |  i2b2 – obesity and comorbidity challenge (2008) | discharge summaries – Partners HealthCare Research Patient Data Repository | Notes: 1,237 (730 train / 507 test) | Obesity and comorbidities: present, absent, questionable, unmentioned |  |  | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/) |
 | i2b2 – Medication challenge (2009) | discharge summaries – Partners HealthCare | notes: 1,243 (696 train / 547 test) | Medication, dosage, mode, frequency, duration, reason  |  |  | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/) |
+| I2b2 – Concepts, assertions, relations (2010)| discharge summaries – Partners HealthCare, i2b2/VA, U Pittsburgh | 1,748 (394 train / 477 test / 877 unannotated) | clinical concepts extraction | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – Concepts, assertions, relations (2010) | discharge summaries – Partners HealthCare, i2b2/VA, U Pittsburgh | 1,748 (394 train / 477 test / 877 unannotated) | Assertion status: Present, absent, possible, conditional, hypothetical, not associated with the patient | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – Concepts, assertions, relations (2010) | discharge summaries – Partners HealthCare, i2b2/VA, U Pittsburgh | 1,748 (394 train / 477 test / 877 unannotated) | Relations: medical problem - treatment relations / medical problem - test relations / medical problem - medical problem relations | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – Coreference challenge (2011) Clinical Partners HealthCare, i2b2/VA, Beth Israel | discharge summaries, progress notes, clinical reports, pathology reports, radiology reports, surgical pathology reports | 5907 | coreference resolution  | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – sentiment analysis (2011) | suicide notes | 1000  | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+ 
 
 
  
