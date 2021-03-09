@@ -21,31 +21,8 @@ Welcome to the practicalConsiderationsCNLP wiki!
 | MiPACQ (Multi-source integrated Platform for Answering Clinical Questions) | Clinical Notes from the Mayo Clinic | 500 | Part-of-speech tags, syntactic trees, predicate-argument structure | UMLS | | [Health NLP Consortium](http://center.healthnlp.org) |
 | DeepPhe | | radiology, pathology, oncology notes of breast cancer patients from the UPMC | 130 | entities, coreference, temporal expressions, temporal relations, cancer specific attributes (stage, grade, TNM, receptors, metastasis)| | [Health NLP Consortium](http://center.healthnlp.org) |
 | CLEF | Suicide Notes Database | 1300 notes collected between 1950 and 2011, 1,278 annotated notes | | | | [Health NLP Consortium](http://center.healthnlp.org) |
- 
- 
- 
- 
- 
-Clinical Abbreviation Sense Inventory
-clinical
-352,267 dictated clinical notes
-440 most frequently used abbreviations and acronyms
-Medical abbreviations
-UMLS, ADAM, Stedman’s Medical Abbreviations, Acronyms & Symbols (4th edition)
- 
- 
-https://conservancy.umn.edu/handle/11299/137703
-
-
-BioScope
-Clinical and Biomedical
-Clinical records, abstracts and full articles
-> 20,000 sentences
-Negation, speculation and linguistic scope
- 
- 
- 
-https://rgai.inf.u-szeged.hu/node/105
+| Clinical Abbreviation Sense Inventory |  | 352,267 dictated clinical notes, 440 most frequently used abbreviations and acronyms | medical abbreviations | UMLS, ADAM, Stedman’s Medical Abbreviations, Acronyms & Symbols (4th edition) | | [Linguistic Annotations](https://conservancy.umn.edu/handle/11299/137703)|
+| BioScope | | clinical records, abstracts and full articles | 20,000 sentences | Negation, speculation and linguistic scope | | [Linguistic Annotations](https://rgai.inf.u-szeged.hu/node/105) |
 
 
  
