@@ -12,7 +12,14 @@ Welcome to the practicalConsiderationsCNLP wiki!
 | i2b2 – Concepts, assertions, relations (2010) | discharge summaries – Partners HealthCare, i2b2/VA, U Pittsburgh | 1,748 (394 train / 477 test / 877 unannotated) | Assertion status: Present, absent, possible, conditional, hypothetical, not associated with the patient | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
 | i2b2 – Concepts, assertions, relations (2010) | discharge summaries – Partners HealthCare, i2b2/VA, U Pittsburgh | 1,748 (394 train / 477 test / 877 unannotated) | Relations: medical problem - treatment relations / medical problem - test relations / medical problem - medical problem relations | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
 | i2b2 – Coreference challenge (2011) Clinical Partners HealthCare, i2b2/VA, Beth Israel | discharge summaries, progress notes, clinical reports, pathology reports, radiology reports, surgical pathology reports | 5907 | coreference resolution  | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
-| i2b2 – sentiment analysis (2011) | suicide notes | 1000  | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – sentiment analysis (2011) | suicide notes | 1000  | | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| I2b2 – temporal relations task (2012), SemEval 2016 – Clinical TempEval Tasks | discharge summaries – Partners HealthCare, i2b2/VA, U Pittsburgh | 394 | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – Deidentification (2014) | clinical notes | 296 patients, 1304 notes | | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| i2b2 – heart disease risk factors (2014) | clinical notes | Longitudinal record for 296 patients, 1304 notes, 3 cohorts: with CAD, no CAD, develop CAD | Risk factors: diabetes, CAD, Hyperlipidemia, Hypertension, Obesity, Family History, Smoker, Medication | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
+| IRDoC for Psychiatry Challenge* - 2016 CEGS N-GRID shared tasks | neuropsychiatry clinical records – Partners HealthCare, Neuropsychiatric Genome_Scale and RDoC individualized Domains, Harvard Medical School | 816  | | | |
+| THYME – temporal relations, Clinical TempEval 2015, 2016, 2017 | Pathology, radiology, oncology notes for colon and breast cancer patients |
+1200 | | | [Health NLP Consortium](http://center.healthnlp.org) |
+
  
 
 
