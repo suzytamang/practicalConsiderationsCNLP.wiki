@@ -17,8 +17,7 @@ Welcome to the practicalConsiderationsCNLP wiki!
 | i2b2 – Deidentification (2014) | clinical notes | 296 patients, 1304 notes | | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
 | i2b2 – heart disease risk factors (2014) | clinical notes | Longitudinal record for 296 patients, 1304 notes, 3 cohorts: with CAD, no CAD, develop CAD | Risk factors: diabetes, CAD, Hyperlipidemia, Hypertension, Obesity, Family History, Smoker, Medication | | | [Linguistic Annotations](https://portal.dbmi.hms.harvard.edu/)|
 | IRDoC for Psychiatry Challenge* - 2016 CEGS N-GRID shared tasks | neuropsychiatry clinical records – Partners HealthCare, Neuropsychiatric Genome_Scale and RDoC individualized Domains, Harvard Medical School | 816  | | | |
-| THYME – temporal relations, Clinical TempEval 2015, 2016, 2017 | Pathology, radiology, oncology notes for colon and breast cancer patients |
-1200 | | | [Health NLP Consortium](http://center.healthnlp.org) |
+| THYME – temporal relations, Clinical TempEval 2015, 2016, 2017 | Pathology, radiology, oncology notes for colon and breast cancer patients | 1200 | | | [Health NLP Consortium](http://center.healthnlp.org) |
 
  
 
