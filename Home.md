@@ -1,5 +1,12 @@
 Welcome to the practicalConsiderationsCNLP wiki!
 
+Our wiki provides a checklist of questions to get you started on your next clinical NLP project.  Also, a list of NLP community resources to get you going that includes software, clinical notes and annotated linguistic corpora for English clinical text.  
+
+If you'd like to become a contributor to our wiki, please contact us!  We'd love to have more people get involved with extending and maintaining this community resource.
+
+***
+
+
 | TASK | DATA SOURCE | SIZE | CONCEPTS | VOCABULARY | WEBSITE | NOTES |
 | ---- | ----------- | ---- | -------- | ---------- | ------- |------ |
 | ShARe/CLEF 2013, tasks 1 and 2 | Clinical records (MIMIC II, v2.5) – discharge summaries, ECG reports, echo reports, radiology reports | 300 notes (200 train / 100 test)  | Disorders, acronyms/abbreviations | UMLS | [Linguistic Annotations](http://center.healthnlp.org); [Clinical Text](https://physionet.org/content/semeval2015/2.0/ ) | Limited to ICU type of notes.  Annotations and text are not obtained through the same portal |
