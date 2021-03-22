@@ -1,4 +1,4 @@
-Welcome to the practicalConsiderationsCNLP wiki!
+Welcome to the _Practical Considerations for Clinical Natural Language Processing_ wiki!
 
 Our wiki provides a checklist of questions to get you started on your next clinical NLP project.  Also, a list of NLP community resources to get you going that includes software, clinical notes and annotated linguistic corpora for English clinical text.  
 
