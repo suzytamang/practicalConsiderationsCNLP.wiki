@@ -4,7 +4,7 @@ Our resources linked below were developed as a result of shared knowledge across
 
 [New Project Checklist](https://github.com/suzytamang/practicalConsiderationsCNLP/wiki/New-Project-Checklist)
 
-Data Readiness Assessment
+[Data Readiness Assessment](https://github.com/suzytamang/practicalConsiderationsCNLP/wiki/Data-Readiness-Assessment)
 
 If you'd like to become a contributor to our wiki, please contact us!  We'd love to have more people get involved with extending and maintaining this community resource.
 
