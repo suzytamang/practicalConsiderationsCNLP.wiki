@@ -7,5 +7,3 @@ Our resources linked below were developed as a result of shared knowledge across
 * [Clinical NLP Resources](https://github.com/suzytamang/practicalConsiderationsCNLP/wiki/Clinical-NLP-Resources)
 
 
-If you'd like to become a contributor to our wiki, please contact us!  We'd love to have more people get involved with extending and maintaining this community resource.
-
